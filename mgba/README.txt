@@ -2,7 +2,7 @@ Crystal Noir Live Link
 ======================
 
 This script connects the game you are playing in mGBA (0.10 or newer) to
-the calc running on this computer (see ../README.md for how to start it).
+the calc running on this computer (started with the "Start Calc" file in the folder above).
 Your party, PC boxes and battles show up in the calc as you play.
 
 WHAT IT CAN AND CAN'T DO

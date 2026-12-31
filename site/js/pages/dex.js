@@ -201,41 +201,41 @@
 			});
 		});
 		var rows = Array.from(moves.values()).sort(function (a, b) {
-			if (a.first !== b.first) {
-				return a.first - b.first;
-			}
-			if (a.first === Infinity) {
-				var slot = function (r) { return HC.db.movesBy.get(r.move).tm || ""; };
-				return slot(a).localeCompare(slot(b));
-			}
-			return a.move.localeCompare(b.move);
+			return a.first === b.first ? a.move.localeCompare(b.move) : a.first - b.first;
 		});
 		return { line: line, rows: rows };
 	}
 
+	// Level-up moves and machine moves, a box each. A move learned both ways is in both.
 	function evoMoves(s) {
 		var r = evoMoveRows(s);
-		var head = r.line.map(function (key) {
-			return '<th scope="col"' + (key === s.key ? ' class="here"' : '') + '>' + esc(HC.fmt.species(key)) + '</th>';
+		var slot = function (row) { return HC.db.movesBy.get(row.move).tm || ""; };
+		var level = r.rows.filter(function (row) { return row.first !== Infinity; });
+		var machine = r.rows.filter(function (row) {
+			return row.stages.some(function (stage) { return stage.machine; });
+		}).sort(function (a, b) { return slot(a).localeCompare(slot(b)) || a.move.localeCompare(b.move); });
+		return moveBox("LEVEL-UP MOVES", s, r.line, level, function (stage) {
+			return stage.levels.length ? "Lv " + stage.levels.join(", ") : "";
+		}) + moveBox("TM AND HM MOVES", s, r.line, machine, function (stage, move) {
+			return stage.machine ? machineTag(move) : "";
+		});
+	}
+
+	function moveBox(title, s, line, rows, cell) {
+		var here = function (i) { return line[i] === s.key ? ' class="here"' : ''; };
+		var head = line.map(function (key, i) {
+			return '<th scope="col"' + here(i) + '>' + esc(HC.fmt.species(key)) + '</th>';
 		}).join("");
-		var body = r.rows.map(function (row) {
+		var body = rows.map(function (row) {
 			var move = HC.db.movesBy.get(row.move);
-			var cells = row.stages.map(function (stage, i) {
-				var parts = [];
-				if (stage.levels.length) {
-					parts.push("Lv " + stage.levels.join(", "));
-				}
-				if (stage.machine) {
-					parts.push(machineTag(move));
-				}
-				return '<td' + (r.line[i] === s.key ? ' class="here"' : '') + '>' +
-					(parts.join(" ") || '<span class="faint">–</span>') + '</td>';
-			}).join("");
-			return '<tr><td>' + link("#/dex/move/" + row.move, esc(HC.fmt.move(row.move))) + '</td>' + cells + '</tr>';
+			return '<tr><td>' + link("#/dex/move/" + row.move, esc(HC.fmt.move(row.move))) + '</td>' +
+				row.stages.map(function (stage, i) {
+					return '<td' + here(i) + '>' + (cell(stage, move) || '<span class="faint">–</span>') + '</td>';
+				}).join("") + '</tr>';
 		}).join("");
-		return '<div class="frame dark evo-moves"><p class="frame-title">MOVES</p>' +
+		return '<div class="frame dark evo-moves"><p class="frame-title">' + title + '</p>' + (rows.length ?
 			'<div class="table-wrap"><table class="grid"><thead><tr><th scope="col">Move</th>' + head +
-			'</tr></thead><tbody>' + body + '</tbody></table></div></div>';
+			'</tr></thead><tbody>' + body + '</tbody></table></div>' : '<p class="faint">None.</p>') + '</div>';
 	}
 
 	// The TM, HM or tutor tag for a move, from its slot label (TM05, HM01, MT02).
@@ -315,7 +315,7 @@
 			"<div class=\"frame dark\"><p class=\"frame-title\">BASE STATS</p>" + statBars(s) + dexEntry(s) + "</div>" +
 			"</div>" +
 			"<div class=\"frame dark\"><p class=\"frame-title\">EVOLUTION</p>" + family(s) + "</div>" +
-			'<div class="two dex-details">' + evoMoves(s) + locations(s) + '</div>' +
+			'<div class="two dex-details">' + evoMoves(s) + '</div>' + locations(s) +
 			(brought.length ? "<div class=\"frame dark\"><p class=\"frame-title\">YOU BROUGHT IT TO</p><ul class=\"menu compact\">" +
 				brought.map(function (b) {
 					return "<li>" + link("#/trainer/" + b.trainer.key, esc(HC.fmt.trainer(b.trainer)) + " <span class=\"faint\">" + b.n + " of " + b.total +

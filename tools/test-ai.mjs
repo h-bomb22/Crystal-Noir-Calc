@@ -168,5 +168,16 @@ same("quarter shift", [10, 8, 1, 256, 258].map(HC.ai.quarterShift), [258, 2, 512
 	console.log("ran the AI for " + checked + " trainer Pokemon");
 }
 
+// The live link's trainer lookup: exact team, a level off, one Pokemon off, a stranger.
+HC.store = { get: (k, d) => d, set() {}, setting: (k, d) => d };
+require(path.join(site, "js/state/run.js"));
+const team = (key) => HC.db.trainersBy.get(key).team.map((m) => ({ species: m.species, level: m.level }));
+const who = (party) => (HC.run.trainerOfParty(party) || { key: null }).key;
+const n2 = team("n-2");
+same("live: exact team", who(n2), "n-2");
+same("live: one level off", who(n2.map((m, i) => i ? m : { ...m, level: m.level + 1 })), "n-2");
+same("live: one Pokemon off", who(n2.map((m, i) => i ? m : { ...m, species: "patrat" })), "n-2");
+same("live: unknown team", who(n2.map((m) => ({ ...m, species: "patrat" }))), null);
+
 console.log(passed + " passed, " + failed + " failed");
 process.exit(failed ? 1 : 0);

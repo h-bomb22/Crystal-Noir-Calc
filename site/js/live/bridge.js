@@ -529,6 +529,12 @@
 					live.fightOf[b.trainer_class + ":" + b.trainer_id] = t.key;
 				}
 				var known = t && t.team[b.cur_enemy_mon];
+				// A near match can hold another Pokemon in this slot; its item is not this one's.
+				var row = (b.enemy_party || [])[b.cur_enemy_mon];
+				var inSlot = row && HC.db.speciesByIdx.get(row.species);
+				if (known && inSlot && inSlot.key !== known.species) {
+					known = null;
+				}
 				// A wild battle (or a fight the calc does not list) keeps the
 				// fight you had picked, to put back when it ends. A pick made
 				// during it becomes the one kept. A listed fight replaces it.

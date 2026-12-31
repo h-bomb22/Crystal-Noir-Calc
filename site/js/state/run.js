@@ -203,7 +203,7 @@
 	/**
 	 * The trainer whose team is this party. data.json has no trainer class or
 	 * id numbers, so a live battle is recognised by the team itself: the same
-	 * species at the same levels, in order.
+	 * species at the same levels, in order, or failing that the nearest team.
 	 *
 	 * @param {Array} party [{species, level}] as the bridge sends it
 	 * @return {object|null}
@@ -222,9 +222,33 @@
 			return t.team.map(function (m) { return m.species + ":" + m.level; }).join(",") === sig;
 		});
 		if (!hits.length) {
-			return null;
+			hits = nearestTeams(party.map(function (m) { return { species: m && name(m.species), level: m && m.level }; }));
 		}
-		return hits.find(shown) || hits[0];
+		return hits.find(shown) || hits[0] || null;
+	}
+
+	// The game and data.json can differ by a level or a Pokemon. The closest team
+	// still counts when at least 3 slots, and over half, hold the same species.
+	function nearestTeams(party) {
+		var best = 0;
+		var hits = [];
+		HC.db.trainers.forEach(function (t) {
+			var same = t.team.filter(function (m, i) { return party[i] && party[i].species === m.species; }).length;
+			if (same < 3 || same * 2 <= Math.max(t.team.length, party.length)) {
+				return;
+			}
+			var score = same * 10 + t.team.filter(function (m, i) {
+				return party[i] && party[i].species === m.species && party[i].level === m.level;
+			}).length;
+			if (score > best) {
+				best = score;
+				hits = [];
+			}
+			if (score === best) {
+				hits.push(t);
+			}
+		});
+		return hits;
 	}
 
 	/**

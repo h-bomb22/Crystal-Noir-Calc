@@ -1,0 +1,80 @@
+/*
+ * Design tokens: Crystal Noir gray and purple. The --gb-* names are the Hydra
+ * calc's (sea, jade, mint...), kept so its updates still merge; the values are Noir's.
+ */
+@font-face {
+	font-family: "Press Start 2P";
+	src: url("../fonts/press-start-2p-latin-400-normal.woff2") format("woff2");
+	font-weight: 400;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Ubuntu Mono";
+	src: url("../fonts/ubuntu-mono-latin-400-normal.woff2") format("woff2");
+	font-weight: 400;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Ubuntu Mono";
+	src: url("../fonts/ubuntu-mono-latin-700-normal.woff2") format("woff2");
+	font-weight: 700;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Ubuntu Mono";
+	src: url("../fonts/ubuntu-mono-latin-ext-400-normal.woff2") format("woff2");
+	font-weight: 400;
+	unicode-range: U+0100-024F, U+1E00-1EFF;
+	font-display: swap;
+}
+
+:root {
+	/* Palette */
+	--gb-black: #000000;
+	--gb-deep: #25232c;
+	--gb-pine: #3a3843;
+	--gb-teal: #56525f;
+	--gb-sea: #676370;
+	--gb-jade: #6d6879;
+	--gb-emerald: #a29eae;
+	--gb-leaf: #aaa6b5;
+	--gb-aqua: #b8a4f0;
+	--gb-mint: #c3bccf;
+	--gb-foam: #e9e6f0;
+	--gb-white: #f3f1f8;
+	--gb-navy: #29295a;
+	--gb-dusk: #4a4a84;
+	--gb-violet: #524294;
+	--gb-lilac: #7b7bb5;
+
+	/* Roles */
+	--bg: #0e0d12;
+	--bg-2: #17161b;
+	--panel: #1e1d23;
+	--panel-2: #2b2932;
+	--line: var(--gb-sea);
+	--line-hi: var(--gb-emerald);
+	--text: var(--gb-white);
+	--text-dim: #bcb8c6;
+	--text-faint: #928e9c;
+	--accent: var(--gb-aqua);
+	--accent-2: var(--gb-lilac);
+	--focus: var(--gb-foam);
+
+	/* Damage tiers: OHKO down to no KO */
+	--ko-1: #f0506e;
+	--ko-2: #f5a65b;
+	--ko-3: #e8d36a;
+	--ko-4: #c9c5d4;
+	--ko-n: #7b7bb5;
+
+	--font-pixel: "Press Start 2P", ui-monospace, monospace;
+	--font-body: "Ubuntu Mono", ui-monospace, Menlo, Consolas, monospace;
+
+	--px: 2px;            /* one Game Boy pixel at site scale */
+	--gap: 12px;
+	--gap-lg: 20px;
+	--radius: 0;
+	--max: 1180px;
+	color-scheme: dark;
+}

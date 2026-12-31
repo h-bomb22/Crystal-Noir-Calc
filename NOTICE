@@ -1,0 +1,34 @@
+Crystal Noir calc
+=================
+
+A fan tool for the Pokemon Crystal Noir ROM hack. Not affiliated with Nintendo,
+Game Freak or The Pokemon Company. Pokemon names, data and artwork belong to
+their owners. The calc's author did not make Crystal Noir.
+
+Code
+  The site's code is MIT licensed (see LICENSE). Copyright H-Bomb.
+  Inspired by Emily Ploszaj's emi.dev calculator. Contains none of its code.
+
+Game data (site/data/data.json)
+  Crystal Noir's game data, by camplaysoboe, in the format of emi's
+  calculators. It is shipped unchanged; the calc reads it on every load.
+
+Trainer AI (site/js/engine/ai.js, site/data/ai-doc.js)
+  Written from Emily Ploszaj's description of the Crystal Kaizo+ trainer AI,
+  https://emi.dev/blog/crystal-kaizo-plus-ai/.
+
+Engine tables (site/data/move-effects.js, item-ids.js, supplement.js)
+  Move effects, item numbers and battle tables from the pret/pokecrystal
+  disassembly of Pokemon Crystal.
+
+Pictures
+  site/images/pokemon: Pokemon Black and White sprites, from pokemondb.net.
+  site/images/items: item icons from emi's calculator.
+  site/images/map: Pokemon Crystal's Pokegear town maps, drawn from the
+  pret/pokecrystal graphics by tools/gen-townmap.py.
+
+Fonts (site/fonts/)
+  Press Start 2P, Copyright 2012 The Press Start 2P Project Authors, SIL Open
+  Font License 1.1 (site/fonts/OFL-1.1.txt). Unmodified.
+  Ubuntu Mono, Copyright Canonical Ltd, Ubuntu Font Licence 1.0
+  (site/fonts/UFL-1.0.txt). Unmodified.

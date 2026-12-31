@@ -1,0 +1,45 @@
+/*
+ * The Pokegear town map (js/shared/townmap.js): the map frames, its bars,
+ * chips and square markers. Shared with the Dev Studio, which links this
+ * file so its region map draws exactly like the Map page.
+ */
+
+.maps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--gap); margin: 12px 0; }
+/* + .frame too: pages.css (linked after this file) spaces .frame + .frame. */
+.maps > .frame, .maps > .frame + .frame { margin: 0; }
+.townmap { position: relative; width: 100%; max-width: 560px; margin: 0 auto; aspect-ratio: 160 / 144; }
+.townmap .tm-art { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+.tm-mark {
+	position: absolute;
+	width: 4.4%;
+	aspect-ratio: 1;
+	transform: translate(-50%, -50%);
+	background: var(--m);
+	border: var(--px) solid #000;
+	box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+.tm-mark.multi::after { content: ""; position: absolute; right: -4px; top: -4px; width: 5px; height: 5px; background: #fff; border: 1px solid #000; }
+.tm-mark:hover, .tm-mark.focus { outline: var(--px) solid var(--gb-white); z-index: 2; transform: translate(-50%, -50%) scale(1.25); }
+.tm-mark.focus { animation: tm-flash 2.4s steps(1) infinite; }
+.tm-mark.later { opacity: 0.25; filter: grayscale(1); }
+.townmap.bars { container-type: inline-size; }
+.tm-bar { position: absolute; display: flex; align-items: center; justify-content: center; background: var(--m); border: var(--px) solid #0e0d12; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5); color: #0e0d12; text-decoration: none; overflow: hidden; }
+.tm-bar span { font-family: var(--font-pixel); font-size: clamp(6px, 1.7cqw, 10px); line-height: 1; letter-spacing: -0.06em; white-space: nowrap; color: #ffffff; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 1px 0 #000, 0 -1px 0 #000, 1px 0 0 #000, -1px 0 0 #000; }
+.tm-bar.tall span { writing-mode: vertical-rl; text-orientation: upright; letter-spacing: -0.2em; }
+.tm-bar:hover, .tm-bar.focus { outline: var(--px) solid var(--gb-white); z-index: 2; text-decoration: none; }
+.tm-bar.focus { animation: tm-flash 2.4s steps(1) infinite; }
+@keyframes tm-flash { 60% { opacity: 0.2; } }
+@media (prefers-reduced-motion: reduce) { .tm-bar.focus, .tm-chip.focus { animation: none; } }
+.tm-bar.later { opacity: 0.25; filter: grayscale(1); }
+.tm-bar.multi::after { content: ""; position: absolute; right: 1px; top: 1px; width: 4px; height: 4px; background: #fff; border: 1px solid #000; }
+.tm-bar.caught { background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.6) 0 2px, transparent 2px 5px); }
+.tm-bar.striped { background-image: var(--stripes); }
+.tm-bar.striped.caught { background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.6) 0 2px, transparent 2px 5px), var(--stripes); }
+/* A place the bars would hide: a framed square next to the bar, its own link. */
+.tm-chip { position: absolute; z-index: 1; background: var(--m); border: var(--px) solid #0e0d12; box-shadow: inset 0 0 0 2px #ffffff, 0 0 0 1px rgba(255, 255, 255, 0.5); }
+.tm-chip.striped { background-image: var(--stripes); }
+.tm-chip.caught { background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.6) 0 2px, transparent 2px 5px); }
+.tm-chip:hover, .tm-chip.focus { outline: var(--px) solid var(--gb-white); z-index: 3; }
+.tm-chip.focus { animation: tm-flash 2.4s steps(1) infinite; }
+.tm-chip.later { opacity: 0.25; filter: grayscale(1); }
+@container (max-width: 300px) { .tm-bar span { display: none; } }

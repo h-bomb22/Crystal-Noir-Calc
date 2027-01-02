@@ -3583,12 +3583,12 @@
                         {
                             "chance": 30,
                             "level": 20,
-                            "pokemon": "yamask"
+                            "pokemon": "alomomola"
                         },
                         {
                             "chance": 10,
                             "level": 20,
-                            "pokemon": "frillish"
+                            "pokemon": "basculin"
                         }
                     ],
                     "type": "surfing"
@@ -3732,112 +3732,112 @@
                          "day": [
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "rhyhorn"
+                                "level": 32,
+                                "pokemon": "simisear"
                             },
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "gurdurr"
+                                "level": 32,
+                                "pokemon": "litwick"
                             },
                             {
                                 "chance": 20,
-                                "level": 36,
-                                "pokemon": "gligar"
-                            },
-                            {
-                                "chance": 10,
-                                "level": 36,
-                                "pokemon": "gligar"
-                            },
-                            {
-                                "chance": 5,
-                                "level": 36,
+                                "level": 32,
                                 "pokemon": "lampent"
                             },
                             {
+                                "chance": 10,
+                                "level": 32,
+                                "pokemon": "simisear"
+                            },
+                            {
+                                "chance": 5,
+                                "level": 32,
+                                "pokemon": "darmanitan-zen"
+                            },
+                            {
                                 "chance": 4,
-                                "level": 36,
-                                "pokemon": "gothorita"
+                                "level": 32,
+                                "pokemon": "larvesta"
                             },
                             {
                                 "chance": 1,
-                                "level": 36,
-                                "pokemon": "gothorita"
+                                "level": 32,
+                                "pokemon": "heatmor"
                             }
                         ],
                         "morning": [
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "gurdurr"
+                                "level": 32,
+                                "pokemon": "simisear"
                             },
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "gligar"
+                                "level": 32,
+                                "pokemon": "litwick"
                             },
                             {
                                 "chance": 20,
-                                "level": 36,
-                                "pokemon": "rhyhorn"
-                            },
-                            {
-                                "chance": 10,
-                                "level": 36,
-                                "pokemon": "gothorita"
-                            },
-                            {
-                                "chance": 5,
-                                "level": 36,
+                                "level": 32,
                                 "pokemon": "lampent"
                             },
                             {
+                                "chance": 10,
+                                "level": 32,
+                                "pokemon": "simisear"
+                            },
+                            {
+                                "chance": 5,
+                                "level": 32,
+                                "pokemon": "darmanitan-zen"
+                            },
+                            {
                                 "chance": 4,
-                                "level": 36,
-                                "pokemon": "zoroark"
+                                "level": 32,
+                                "pokemon": "larvesta"
                             },
                             {
                                 "chance": 1,
-                                "level": 36,
-                                "pokemon": "zoroark"
+                                "level": 32,
+                                "pokemon": "heatmor"
                             }
                         ],
                         "night": [
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "gligar"
+                                "level": 32,
+                                "pokemon": "simisear"
                             },
                             {
                                 "chance": 30,
-                                "level": 36,
-                                "pokemon": "gothorita"
+                                "level": 32,
+                                "pokemon": "litwick"
                             },
                             {
                                 "chance": 20,
-                                "level": 36,
-                                "pokemon": "zoroark"
-                            },
-                            {
-                                "chance": 10,
-                                "level": 36,
-                                "pokemon": "gurdurr"
-                            },
-                            {
-                                "chance": 5,
-                                "level": 36,
+                                "level": 32,
                                 "pokemon": "lampent"
                             },
                             {
+                                "chance": 10,
+                                "level": 32,
+                                "pokemon": "simisear"
+                            },
+                            {
+                                "chance": 5,
+                                "level": 32,
+                                "pokemon": "darmanitan-zen"
+                            },
+                            {
                                 "chance": 4,
-                                "level": 36,
-                                "pokemon": "rhyhorn"
+                                "level": 32,
+                                "pokemon": "larvesta"
                             },
                             {
                                 "chance": 1,
-                                "level": 36,
-                                "pokemon": "rhyhorn"
+                                "level": 32,
+                                "pokemon": "heatmor"
                             }
                         ]
                     },
@@ -3847,18 +3847,18 @@
                     "pool": [
                         {
                             "chance": 60,
-                            "level": 35,
-                            "pokemon": "seadra"
+                            "level": 20,
+                            "pokemon": "simipour"
                         },
                         {
                             "chance": 30,
-                            "level": 35,
-                            "pokemon": "garbodor"
+                            "level": 20,
+                            "pokemon": "alomomola"
                         },
                         {
                             "chance": 10,
-                            "level": 35,
-                            "pokemon": "amoonguss"
+                            "level": 20,
+                            "pokemon": "basculin"
                         }
                     ],
                     "type": "surfing"
@@ -3866,14 +3866,6 @@
                 {
                     "pool": "fishing.lake.old",
                     "type": "old-rod"
-                },
-                {
-                    "pool": "fishing.lake.good",
-                    "type": "good-rod"
-                },
-                {
-                    "pool": "fishing.lake.super",
-                    "type": "super-rod"
                 }
             ]
         },
@@ -4006,12 +3998,12 @@
                         {
                             "chance": 30,
                             "level": 20,
-                            "pokemon": "yamask"
+                            "pokemon": "alomomola"
                         },
                         {
                             "chance": 10,
                             "level": 20,
-                            "pokemon": "frillish"
+                            "pokemon": "basculin"
                         }
                     ],
                     "type": "surfing"
@@ -4798,17 +4790,17 @@
                              {
                                 "chance": 30,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "emolga"
                             },
                             {
                                 "chance": 30,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "eelektrik"
                             },
                             {
                                 "chance": 20,
                                 "level": 30,
-                                "pokemon": "zebstrika"
+                                "pokemon": "galvantula"
                             },
                             {
                                 "chance": 10,
@@ -4823,7 +4815,7 @@
                             {
                                 "chance": 4,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "druddigon"
                             },
                             {
                                 "chance": 1,
@@ -4835,12 +4827,12 @@
           		    {
                                 "chance": 30,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "stunfisk"
                             },
                             {
                                 "chance": 30,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "krokorok"
                             },
                             {
                                 "chance": 20,
@@ -4850,7 +4842,7 @@
                             {
                                 "chance": 10,
                                 "level": 30,
-                                "pokemon": "krokorok"
+                                "pokemon": "sandile"
                             },
                             {
                                 "chance": 5,
@@ -4860,7 +4852,7 @@
                             {
                                 "chance": 4,
                                 "level": 30,
-                                "pokemon": "bouffalant"
+                                "pokemon": "druddigon"
                             },
                             {
                                 "chance": 1,
@@ -4877,17 +4869,17 @@
                             {
                                 "chance": 30,
                                 "level": 30,
-                                "pokemon": "beheeyem"
+                                "pokemon": "munna"
                             },
                             {
                                 "chance": 20,
                                 "level": 30,
-                                "pokemon": "musharna"
+                                "pokemon": "gothorita"
                             },
                             {
                                 "chance": 10,
                                 "level": 30,
-                                "pokemon": "gothorita"
+                                "pokemon": "musharna"
                             },
                             {
                                 "chance": 5,
@@ -6547,12 +6539,12 @@
                             {
                                 "chance": 10,
                                 "level": 5,
-                                "pokemon": "solosis"
+                                "pokemon": "woobat"
                             },
                             {
                                 "chance": 5,
                                 "level": 5,
-                                "pokemon": "patrat"
+                                "pokemon": "solosis"
                             },
                             {
                                 "chance": 4,
@@ -6573,17 +6565,17 @@
                         {
                             "chance": 60,
                             "level": 40,
-                            "pokemon": "poliwhirl"
+                            "pokemon": "simipour"
                         },
                         {
                             "chance": 30,
                             "level": 40,
-                            "pokemon": "ferrothorn"
+                            "pokemon": "basculin"
                         },
                         {
                             "chance": 10,
                             "level": 40,
-                            "pokemon": "corsola"
+                            "pokemon": "alomomola"
                         }
                     ],
                     "type": "surfing"
@@ -6644,7 +6636,7 @@
                             {
                                 "chance": 30,
                                 "level": 4,
-                                "pokemon": "pidove"
+                                "pokemon": "woobat"
                             },
                             {
                                 "chance": 30,
@@ -6696,7 +6688,7 @@
                             {
                                 "chance": 10,
                                 "level": 4,
-                                "pokemon": "pidove"
+                                "pokemon": "woobat"
                             },
                             {
                                 "chance": 5,
@@ -6706,7 +6698,7 @@
                             {
                                 "chance": 4,
                                 "level": 4,
-                                "pokemon": "woobat"
+                                "pokemon": "pidove"
                             },
                             {
                                 "chance": 1,
@@ -7353,7 +7345,7 @@
                     "type": "surfing"
                 },
                 {
-                    "pool": "fishing.pond.old",
+                    "pool": "fishing.shore.old",
                     "type": "old-rod"
                 },
                 {
@@ -12815,6 +12807,17 @@
                 {
                     "pool": "headbutt.town",
                     "type": "headbutt"
+                },
+                {
+                    "pool": [
+                        {
+                            "chance": 100,
+                            "extra": "Traded for beheeyem in the southern house",
+                            "level": 1,
+                            "pokemon": "beheeyem"
+                        }
+                    ],
+                    "type": "trade"
                 }
             ]
         },
@@ -12825,18 +12828,18 @@
                     "pool": [
                         {
                             "chance": 60,
-                            "level": 34,
+                            "level": 20,
                             "pokemon": "swanna"
                         },
                         {
                             "chance": 30,
-                            "level": 34,
+                            "level": 20,
                             "pokemon": "basculin"
                         },
                         {
                             "chance": 10,
-                            "level": 34,
-                            "pokemon": "beartic"
+                            "level": 20,
+                            "pokemon": "cubchoo"
                         }
                     ],
                     "type": "surfing"
@@ -12844,14 +12847,6 @@
                 {
                     "pool": "fishing.ocean.old",
                     "type": "old-rod"
-                },
-                {
-                    "pool": "fishing.ocean.good",
-                    "type": "good-rod"
-                },
-                {
-                    "pool": "fishing.ocean.super",
-                    "type": "super-rod"
                 },
                 {
                     "pool": "headbutt.town",
@@ -12907,7 +12902,7 @@
                     "type": "old-rod"
                 },
                 {
-                    "pool": "headbutt.town",
+                    "pool": "headbutt.canyon",
                     "type": "headbutt"
                 }
             ]
@@ -13281,6 +13276,17 @@
                 {
                     "pool": "rock.rock",
                     "type": "rock"
+                },
+                {
+                    "pool": [
+                        {
+                            "chance": 100,
+                            "extra": "None",
+                            "level": 15,
+                            "pokemon": "munna"
+                        }
+                    ],
+                    "type": "gift"
                 }
             ]
         },
@@ -13390,33 +13396,25 @@
                     "pool": [
                         {
                             "chance": 60,
-                            "level": 50,
-                            "pokemon": "deino"
+                            "level": 20,
+                            "pokemon": "alomomola"
                         },
                         {
                             "chance": 30,
-                            "level": 50,
-                            "pokemon": "deino"
+                            "level": 20,
+                            "pokemon": "alomomola"
                         },
                         {
                             "chance": 10,
-                            "level": 50,
-                            "pokemon": "zweilous"
+                            "level": 20,
+                            "pokemon": "alomomola"
                         }
                     ],
                     "type": "surfing"
                 },
                 {
-                    "pool": "fishing.aerodactyl.old",
+                    "pool": "fishing.lake.old",
                     "type": "old-rod"
-                },
-                {
-                    "pool": "fishing.aerodactyl.good",
-                    "type": "good-rod"
-                },
-                {
-                    "pool": "fishing.aerodactyl.super",
-                    "type": "super-rod"
                 },
                 {
                     "pool": [
@@ -13683,9 +13681,9 @@
                     "pool": [
                         {
                             "chance": 100,
-                            "extra": "Traded for hydreigon",
+                            "extra": "Traded for volcarona",
                             "level": 1,
-                            "pokemon": "keldeo"
+                            "pokemon": "volcarona"
                         }
                     ],
                     "type": "trade"
@@ -13741,10 +13739,6 @@
         {
             "area": "goldenrod-city",
             "pools": [
-                {
-                    "pool": "headbutt.town",
-                    "type": "headbutt"
-                },
                 {
                     "pool": [
                         {
@@ -14366,7 +14360,7 @@
             "name": "miracleberry"
         },
         {
-            "description": "Restores 40hp upon falling under 50% hp",
+            "description": "Restores 50hp upon falling under 50% hp",
             "name": "moomoo-milk"
         },
         {
@@ -14632,6 +14626,11 @@
                     "amount": "1",
                     "info": "talk to guy at entrance after beating Falkner",
                     "item": "sun-stone"
+				},
+				{
+					"amount": "1",
+					"info": "Given by guy on ledge (requires Cut)",
+					"item": "tm-10"
                 }
 			],
             "locations": [
@@ -14813,6 +14812,11 @@
                     "amount": "1",
                     "info": "obtained from men after returning Farfetch'd",
                     "item": "hm-01"
+                },
+                {
+                    "amount": "1",
+                    "info": "obtained from lady in gatehouse",
+                    "item": "tm-22"
                 }
             ],
             "locations": [
@@ -15169,7 +15173,7 @@
                 },
 				{
 					"amount": "renewable",
-					"info": "$10,000 in mart",
+					"info": "$5,000 in mart",
 					"item": "thunderstone"
 				}
             ],
@@ -15269,7 +15273,7 @@
                 },
 				{
                     "amount": "renewable",
-                    "info": "$10,000 in mart",
+                    "info": "$5,000 in mart",
                     "item": "thunderstone"
                 },
 				{
@@ -15662,6 +15666,11 @@
                     "amount": "renewable",
                     "info": "$5,000 in mart",
                     "item": "mysteryberry"
+                },
+                {
+                    "amount": "1",
+                    "info": "$25,000 from blue old man",
+                    "item": "big-gulp"
                 }
             ],
             "locations": [
@@ -18820,7 +18829,7 @@
             "index": 68,
             "name": "counter",
             "power": 1,
-            "pp": 20,
+            "pp": 2,
             "type": "fighting"
         },
         {
@@ -20065,7 +20074,23 @@
             "learnset": [
                 {
                     "level": 1,
-                    "move": "psychic"
+                    "move": "hidden-power"
+                },
+                {
+                    "level": 12,
+                    "move": "thunder-wave"
+                },
+                {
+                    "level": 20,
+                    "move": "psybeam"
+                },
+                {
+                    "level": 27,
+                    "move": "spark"
+                },
+				{
+					"level": 34,
+					"move": "psychic"
                 },
                 {
                     "level": 41,
@@ -20383,10 +20408,6 @@
                 {
                     "level": 44,
                     "move": "submission"
-                },
-                {
-                    "level": 47,
-                    "move": "earthquake"
                 }
             ],
             "name": "fraxure",
@@ -20454,7 +20475,7 @@
                 },
                 {
                     "level": 47,
-                    "move": "cross-chop"
+                    "move": "earthquake"
                 },
                 {
                     "level": 48,
@@ -20466,7 +20487,11 @@
                 },
                 {
                     "level": 55,
-                    "move": "iron-tail"
+                    "move": "rock-slide"
+                },
+                {
+                    "level": 58,
+                    "move": "cross-chop"
                 },
                 {
                     "level": 68,
@@ -20643,16 +20668,16 @@
                     "move": "body-slam"
                 },
                 {
+                    "level": 36,
+                    "move": "horn-attack"
+                },
+                {
                     "level": 38,
                     "move": "sludge-bomb"
                 },
                 {
                     "level": 44,
                     "move": "fury-cutter"
-                },
-                {
-                    "level": 48,
-                    "move": "horn-attack"
                 }
             ],
             "name": "scolipede",
@@ -21049,7 +21074,7 @@
                     "move": "double-edge"
                 },
                 {
-                    "level": 57,
+                    "level": 63,
                     "move": "sky-attack"
                 }
             ],
@@ -23098,7 +23123,7 @@
             "evolutions": [
                 {
                     "into": "galvantula",
-                    "level": 26,
+                    "level": 30,
                     "method": "level"
                 }
             ],
@@ -23464,7 +23489,7 @@
                     "move": "explosion"
                 },
                 {
-                    "level": 65,
+                    "level": 63,
                     "move": "leech-seed"
 				},
 				{
@@ -24697,7 +24722,7 @@
                     "move": "fury-cutter"
                 },
                 {
-                    "level": 44,
+                    "level": 40,
                     "move": "petal-dance"
                 },
                 {
@@ -26305,6 +26330,7 @@
 				"earthquake",
                 "return",
                 "dig",
+				"shadow-ball",
                 "ice-punch",
                 "thunderpunch",
 				"detect",
@@ -27087,7 +27113,7 @@
                     "move": "rock-slide"
                 },
                 {
-                    "level": 59,
+                    "level": 62,
                     "move": "hi-jump-kick"
                 }
             ],
@@ -27150,6 +27176,10 @@
                 {
                     "level": 25,
                     "move": "wing-attack"
+                },
+                {
+                    "level": 30,
+                    "move": "night-shade"
                 },
                 {
                     "level": 37,
@@ -27455,6 +27485,10 @@
                 {
                     "level": 50,
                     "move": "counter"
+                },
+                {
+                    "level": 56,
+                    "move": "cross-chop"
                 }
             ],
             "name": "throh",
@@ -28840,7 +28874,27 @@
             "learnset": [
                 {
                     "level": 1,
-                    "move": "pound"
+                    "move": "hypnosis"
+                },
+                {
+                    "level": 1,
+                    "move": "psybeam"
+                },
+                {
+                    "level": 8,
+                    "move": "confuse-ray"
+                },
+                {
+                    "level": 13,
+                    "move": "dream-eater"
+                },
+                {
+                    "level": 16,
+                    "move": "rock-slide"
+                },
+                {
+                    "level": 21,
+                    "move": "shadow-ball"
                 },
                 {
                     "level": 25,
@@ -29186,6 +29240,10 @@
 				{
 					"level": 50,
 					"move": "giga-drain"
+				},
+				{
+					"level": 54,
+					"move": "morning-sun"
 				}
             ],
             "name": "larvesta",
@@ -29391,6 +29449,10 @@
 		{
 		    "level": 44,
 	            "move": "recover"
+		},
+		{
+		    "level": 52,
+	            "move": "rapid-spin"
 		}
             ],
             "name": "cryogonal",
@@ -29903,11 +29965,11 @@
                 },
                 {
                     "level": 49,
-                    "move": "earthquake"
+                    "move": "magnitude"
                 },
                 {
                     "level": 55,
-                    "move": "dragonbreath"
+                    "move": "twister"
                 }
             ],
             "name": "archen",
@@ -29971,14 +30033,14 @@
                 },
                 {
                     "level": 49,
-                    "move": "earthquake"
+                    "move": "magnitude"
                 },
                 {
                     "level": 55,
-                    "move": "dragonbreath"
+                    "move": "twister"
                 },
                 {
-                    "level": 64,
+                    "level": 71,
                     "move": "drill-peck"
                 }
             ],
@@ -31386,6 +31448,10 @@
                 {
                     "level": 24,
                     "move": "fury-cutter"
+                },
+                {
+                    "level": 29,
+                    "move": "karate-chop"
                 }
             ],
             "name": "dewott",
@@ -31636,7 +31702,7 @@
                     "move": "headbutt"
                 },
                 {
-                    "level": 26,
+                    "level": 29,
                     "move": "thunder-wave"
                 }
             ],
@@ -33016,7 +33082,7 @@
                 },
                 {
                     "level": 38,
-                    "move": "octazooka"
+                    "move": "icy-wind"
                 }
             ],
             "name": "panpour",
@@ -33621,10 +33687,6 @@
                     "move": "poisonpowder"
                 },
                 {
-                    "level": 6,
-                    "move": "bite"
-                },
-                {
                     "level": 8,
                     "move": "karate-chop"
                 },
@@ -33649,12 +33711,16 @@
 					"move": "submission"
 				},
 				{
-					"level": 40,
+					"level": 32,
+					"move": "petal-dance"
+				},
+				{
+					"level": 36,
 					"move": "cross-chop"
 				},
 				{
-					"level": 50,
-					"move": "earthquake"
+					"level": 44,
+					"move": "leech-seed"
 				}		
             ],
             "name": "pansage",
@@ -34247,10 +34313,6 @@
                 {
                     "level": 58,
                     "move": "zap-cannon"
-                },
-                {
-                    "level": 60,
-                    "move": "encore"
                 }
             ],
             "name": "emolga",
@@ -34746,15 +34808,11 @@
                 },
                 {
                     "level": 42,
-                    "move": "sludge-bomb"
+                    "move": "destiny-bond"
                 },
                 {
                     "level": 46,
                     "move": "toxic"
-                },
-                {
-                    "level": 50,
-                    "move": "destiny-bond"
                 }
             ],
             "name": "accelgor",
@@ -36520,8 +36578,12 @@
                     "move": "thunder-wave"
                 },
                 {
-                    "level": 25,
+                    "level": 21,
                     "move": "wing-attack"
+                },
+                {
+                    "level": 26,
+                    "move": "psybeam"
                 },
                 {
                     "level": 32,
@@ -36660,10 +36722,6 @@
                 {
                     "level": 1,
                     "move": "ember"
-                },
-                {
-                    "level": 7,
-                    "move": "rock-throw"
                 },
                 {
                     "level": 13,
@@ -36963,6 +37021,10 @@
                 {
                     "level": 42,
                     "move": "horn-attack"
+                },
+                {
+                    "level": 52,
+                    "move": "rapid-spin"
                 },
                 {
                     "level": 54,
@@ -37360,6 +37422,18 @@
                 {
                     "level": 21,
                     "move": "shadow-ball"
+                },
+                {
+                    "level": 25,
+                    "move": "body-slam"
+                },
+                {
+                    "level": 30,
+                    "move": "moonlight"
+                },
+                {
+                    "level": 36,
+                    "move": "psychic"
                 }
             ],
             "name": "munna",
@@ -38806,7 +38880,7 @@
       "team": [
         {
           "name": "gothita",
-          "level": 12,
+          "level": 13,
           "item": "berry",
           "moves": [
             "charm",
@@ -38817,7 +38891,7 @@
         },
         {
           "name": "minccino",
-          "level": 13,
+          "level": 12,
           "item": "berry",
           "moves": [
             "doubleslap",
@@ -38930,7 +39004,7 @@
           "item": "berry",
           "moves": [
 		    "confuse-ray",
-            "wing-attack",
+            "gust",
             "psybeam",
 	    	"mega-drain"
           ]
@@ -39272,8 +39346,8 @@
           "name": "maractus",
                     "dvs": {
                         "atk": 13,
-						"def": 12,
-						"hp": 11,
+						"def": 13,
+						"hp": 15,
 						"spa": 15,
 						"spd": 15,
 						"spe": 15
@@ -39284,7 +39358,7 @@
             "toxic",
             "synthesis",
             "mega-drain",
-	   	 	"hp-rock"
+	   	 	"hp-bug"
           ]
         }
       ]
@@ -39731,7 +39805,7 @@
 			"leech-seed",
             "double-kick",
             "razor-leaf",
-            "stomp"
+            "swift"
           ]
         }
       ]
@@ -40278,10 +40352,10 @@
           "level": 28,
           "item": "nevermeltice",
           "moves": [
-            "ice-beam",
+            "aurora-beam",
             "reflect",
             "light-screen",
-            "double-edge"
+            "return"
           ]
         },
         {
@@ -40376,7 +40450,7 @@
           "moves": [
             "mud-slap",
             "metal-claw",
-			"rock-slide"
+			"rock-throw"
           ]
         },
         {
@@ -40396,8 +40470,7 @@
           "moves": [
             "submission",
             "sludge",
-            "rock-slide",
-            "body-slam"
+            "tri-attack"
           ]
 	}
       ]
@@ -40893,7 +40966,7 @@
           "item": "metal-coat",
           "moves": [
             "metal-claw",
-            "fury-cutter",
+            "leech-life",
             "slash",
             "mud-slap"
           ]
@@ -41140,9 +41213,9 @@
         {
           "name": "excadrill",
           "level": 34,
-          "item": "soft-sand",
+          "item": "berry-juice",
           "moves": [
-            "mud-slap",
+            "dig",
             "metal-claw",
             "slash",
             "ancientpower"
@@ -41260,8 +41333,8 @@
 		  "level": 35,
 		  "item": "berry-juice",
 		  "moves": [
-			"flame-wheel",
-			"confusion",
+			"belly-drum",
+			"submission",
 			"bite",
 			"headbutt"
 	  ]
@@ -42319,7 +42392,7 @@
         {
           "name": "seismitoad",
           "level": 40,
-          "item": "brightpowder",
+          "item": "gold-berry",
           "moves": [
             "lovely-kiss",
             "hydro-pump",
@@ -42605,9 +42678,9 @@
         {
           "name": "archeops",
 	  	  "level": 41,
-	  	  "item": "dragon-fang",
+	  	  "item": "pink-bow",
 	  	  "moves": [
-	    	"dragonbreath",
+	    	"mud-slap",
 	    	"return",
 	        "ancientpower",
 	    	"wing-attack"
@@ -42615,22 +42688,30 @@
         },
         {
           "name": "sigilyph",
+                    "dvs": {
+                        "atk": 14,
+						"def": 13,
+						"hp": 7,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
 	  	  "level": 42,
 	  	  "item": "twistedspoon",
 	  	  "moves": [
 	    	"confuse-ray",
 	    	"return",
 	        "psychic",
-	    	"wing-attack"
+	    	"hp-water"
           ]
         },
         {
           "name": "seismitoad",
 	  	  "level": 41,
-	  	  "item": "quick-claw",
+	  	  "item": "focus-band",
 	  	  "moves": [
 	    	"surf",
-	    	"ice-beam",
+	    	"ice-punch",
 	        "earthquake",
 	    	"return"
           ]
@@ -42664,6 +42745,17 @@
           ]
         },
         {
+          "name": "escavalier",
+	  	  "level": 41,
+	  	  "item": "quick-claw",
+	  	  "moves": [
+	    	"submission",
+	    	"steel-wing",
+	        "horn-attack",
+	    	"fury-cutter"
+          ]
+        },
+        {
           "name": "simisage",
           "level": 42,
           "item": "blackbelt",
@@ -42672,17 +42764,6 @@
             "leech-seed",
             "cross-chop",
             "petal-dance"
-          ]
-        },
-        {
-          "name": "escavalier",
-	  	  "level": 42,
-	  	  "item": "quick-claw",
-	  	  "moves": [
-	    	"submission",
-	    	"steel-wing",
-	        "horn-attack",
-	    	"fury-cutter"
 		  ]
 		}	    
       ]
@@ -42732,14 +42813,14 @@
       "name": "blackbelt-nob",
       "team": [
         {
-          "name": "conkeldurr",
+          "name": "mienshao",
           "level": 42,
-          "item": "gold-berry",
+          "item": "blackbelt",
           "moves": [
-            "submission",
+            "hi-jump-kick",
             "rock-slide",
-			"mach-punch",
-			"return"
+			"return",
+			"ice-punch"
           ]
         },
         {
@@ -42791,7 +42872,7 @@
 						"spd": 15,
 						"spe": 15
                     },
-          "level": 41,
+          "level": 40,
           "item": "quick-claw",
           "moves": [
             "earthquake",
@@ -42846,7 +42927,7 @@
           "item": "blackbelt",
           "moves": [
             "cross-chop",
-            "rock-slide",
+            "earthquake",
 			"body-slam",
 			"mach-punch"
 		  ]
@@ -42864,21 +42945,13 @@
         },
         {
           "name": "throh",
-                    "dvs": {
-                        "atk": 13,
-						"def": 14,
-						"hp": 11,
-						"spa": 15,
-						"spd": 15,
-						"spe": 15
-                    },
 	  	  "level": 43,
 	  	  "item": "gold-berry",
 	  	  "moves": [
 	    	"cross-chop",
 	    	"ancientpower",
 	        "earthquake",
-	    	"hp-ghost"
+	    	"body-slam"
 		  ]
 		},
 		{
@@ -42893,19 +42966,19 @@
 		  ]
 		},
 		{
-		  "name": "mienshao",
+		  "name": "conkeldurr",
 		  "level": 44,
-		  "item": "nevermeltice",
+		  "item": "gold-berry",
 		  "moves": [
-			"hi-jump-kick",
-			"ice-punch",
-			"body-slam",
-			"sludge-bomb"
+			"cross-chop",
+			"fire-punch",
+			"rock-slide",
+			"mach-punch"
           ]
         },
         {
           "name": "emboar",
-	  	  "level": 44,
+	  	  "level": 43,
 	  	  "item": "charcoal",
 	  	  "moves": [
 	    	"flamethrower",
@@ -43078,11 +43151,11 @@
         },
         {
           "name": "conkeldurr",
-	  	  "level": 47,
+	  	  "level": 46,
 	  	  "item": "focus-band",
 	  	  "moves": [
-	    	"cross-chop",
-	    	"double-edge",
+	    	"submission",
+	    	"frustration",
 	        "sludge-bomb",
 	    	"ice-punch"
 		  ]
@@ -43106,7 +43179,7 @@
         },
         {
           "name": "beheeyem",
-          "level": 48,
+          "level": 47,
           "item": "brightpowder",
           "moves": [
             "psychic",
@@ -43129,7 +43202,7 @@
         {
           "name": "darmanitan-zen",
 	  	  "level": 47,
-	  	  "item": "twistedspoon",
+	  	  "item": "gold-berry",
 	  	  "moves": [
 	    	"hypnosis",
 	    	"psybeam",
@@ -43161,7 +43234,7 @@
 	  	  "level": 48,
 	  	  "item": "gold-berry",
 	  	  "moves": [
-	    	"shadow-ball",
+	    	"night-shade",
 	    	"hp-ice",
 	        "giga-drain",
 	    	"psychic"
@@ -43450,6 +43523,14 @@
         },
         {
           "name": "vanilluxe",
+                    "dvs": {
+                        "atk": 12,
+						"def": 15,
+						"hp": 7,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
           "level": 47,
           "item": "nevermeltice",
           "moves": [
@@ -43528,7 +43609,7 @@
         },
         {
           "name": "seismitoad",
-          "level": 50,
+          "level": 49,
           "item": "quick-claw",
           "moves": [
             "lovely-kiss",
@@ -43561,12 +43642,12 @@
 		},
 		{
 		  "name": "golurk",
-		  "level": 50,
+		  "level": 49,
 		  "item": "gold-berry",
 		  "moves": [
 			"shadow-ball",
 			"earthquake",
-			"ancientpower",
+			"ice-punch",
 			"submission"
 		  ]
 		},
@@ -43771,31 +43852,47 @@
           "item": "miracleberry",
           "moves": [
             "double-edge",
-            "earthquake",
-			"rock-slide",
-			"megahorn"
+            "sleep-talk",
+			"earthquake",
+			"mud-slap"
           ]
         },
         {
           "name": "sigilyph",
+                    "dvs": {
+                        "atk": 12,
+						"def": 13,
+						"hp": 7,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
           "level": 53,
           "item": "miracleberry",
           "moves": [
             "confuse-ray",
-            "wing-attack",
+            "hp-flying",
             "psychic",
             "ice-beam"
           ]
         },
         {
           "name": "galvantula",
+                    "dvs": {
+                        "atk": 14,
+						"def": 12,
+						"hp": 3,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
 	  	  "level": 53,
 	  	  "item": "silverpowder",
 	  	  "moves": [
 	    	"thunderbolt",
 	    	"fury-cutter",
 	        "giga-drain",
-	    	"sludge-bomb"
+	    	"hp-fire"
           ]
         },
         {
@@ -44004,7 +44101,7 @@
             "rest",
             "sacred-fire",
 			"crunch",
-			"psybeam"
+			"psychic"
           ]
         },
         {
@@ -44190,7 +44287,7 @@
 	  	  "item": "quick-claw",
 	  	  "moves": [
 	    	"explosion",
-	    	"headbutt",
+	    	"body-slam",
 	        "hp-fire",
 	    	"giga-drain"
 		  ]
@@ -44202,6 +44299,17 @@
       "name": "gruntm-16",
 	  "meta": "spikes",
       "team": [
+        {
+          "name": "braviary",
+	  	  "level": 54,
+	  	  "item": "focus-band",
+	  	  "moves": [
+	    	"sky-attack",
+	    	"double-edge",
+	        "submission",
+	    	"shadow-ball"
+          ]
+        },
         {
           "name": "basculin",
           "level": 55,
@@ -44222,17 +44330,6 @@
             "dragonbreath",
             "flamethrower",
             "iron-tail"
-          ]
-        },
-        {
-          "name": "braviary",
-	  	  "level": 54,
-	  	  "item": "focus-band",
-	  	  "moves": [
-	    	"sky-attack",
-	    	"double-edge",
-	        "steel-wing",
-	    	"shadow-ball"
 		  ]
 		}	    
       ]
@@ -44299,11 +44396,19 @@
         },
         {
           "name": "maractus",
+                    "dvs": {
+                        "atk": 14,
+						"def": 12,
+						"hp": 3,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
           "level": 55,
           "item": "focus-band",
           "moves": [
-            "synthesis",
             "toxic",
+            "hp-fire",
             "giga-drain",
             "rock-slide"
           ]
@@ -44358,7 +44463,7 @@
         {
           "name": "zoroark",
           "level": 55,
-          "item": "brightpowder",
+          "item": "focus-band",
           "moves": [
             "transform",
 			"crunch",
@@ -44428,12 +44533,12 @@
         {
           "name": "garbodor",
           "level": 55,
-          "item": "leftovers",
+          "item": "quick-claw",
           "moves": [
-            "attract",
+            "explosion",
 			"sludge-bomb",
 			"earthquake",
-			"ancientpower"
+			"giga-drain"
           ]
         },
         {
@@ -44441,7 +44546,7 @@
           "level": 55,
           "item": "leftovers",
           "moves": [
-            "attract",
+            "explosion",
             "rock-slide",
             "earthquake",
             "body-slam"
@@ -44450,9 +44555,9 @@
         {
           "name": "golurk",
 	  	  "level": 55,
-	  	  "item": "leftovers",
+	  	  "item": "gold-berry",
 	  	  "moves": [
-	    	"attract",
+	    	"explosion",
 	    	"earthquake",
 	        "shadow-ball",
 	    	"submission"
@@ -44624,13 +44729,21 @@
         },
         {
           "name": "galvantula",
+                    "dvs": {
+                        "atk": 14,
+						"def": 13,
+						"hp": 7,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
 	  	  "level": 56,
 	  	  "item": "magnet",
 	  	  "moves": [
 	    	"light-screen",
 	    	"thunderbolt",
 	        "giga-drain",
-	    	"crunch"
+	    	"hp-water"
           ]
         },
         {
@@ -44921,10 +45034,10 @@
           "level": 57,
           "item": "focus-band",
           "moves": [
+			"explosion",
             "ice-beam",
             "hp-electric",
-			"waterfall",
-			"explosion"
+			"waterfall"
           ]
         },
         {
@@ -45062,7 +45175,7 @@
 						"spd": 15,
 						"spe": 15
                     },
-          "level": 60,
+          "level": 59,
           "item": "leftovers",
           "moves": [
             "psychic",
@@ -45144,10 +45257,10 @@
 	  	  "level": 60,
 	  	  "item": "focus-band",
 	  	  "moves": [
+			"stun-spore",
 			"petal-dance",
 	    	"fury-cutter",
-	    	"rock-slide",
-	        "shadow-ball"
+	    	"rock-slide"
 		  ]
 		}	    
       ]
@@ -45390,7 +45503,7 @@
         },
         {
           "name": "swoobat",
-          "level": 60,
+          "level": 59,
           "item": "miracleberry",
           "moves": [
             "confuse-ray",
@@ -45401,7 +45514,7 @@
         },
         {
           "name": "sawk",
-          "level": 60,
+          "level": 59,
           "item": "blackbelt",
           "moves": [
             "submission",
@@ -45423,7 +45536,7 @@
           "item": "blackbelt",
           "moves": [
             "hi-jump-kick",
-            "fury-cutter",
+            "hp-dark",
 			"frustration",
 			"fire-punch"
           ]
@@ -45460,7 +45573,7 @@
       "team": [
         {
           "name": "reuniclus",
-          "level": 60,
+          "level": 59,
           "item": "gold-berry",
           "moves": [
             "thunder-wave",
@@ -45540,19 +45653,19 @@
           ]
         },
         {
-          "name": "stunfisk",
+          "name": "excadrill",
           "level": 60,
           "item": "gold-berry",
           "moves": [
             "earthquake",
-            "thunderbolt",
-            "sludge-bomb",
-			"surf"
+            "fury-cutter",
+            "rock-slide",
+			"iron-tail"
           ]
         },
         {
           "name": "darmanitan",
-          "level": 60,
+          "level": 59,
           "item": "quick-claw",
           "moves": [
             "fire-blast",
@@ -45622,7 +45735,7 @@
       "team": [
         {
           "name": "beheeyem",
-          "level": 60,
+          "level": 59,
           "item": "gold-berry",
           "moves": [
             "psychic",
@@ -45633,7 +45746,7 @@
         },
         {
           "name": "krookodile",
-	  	  "level": 60,
+	  	  "level": 59,
 	  	  "item": "soft-sand",
 	  	  "moves": [
 	    	"earthquake",
@@ -45672,14 +45785,22 @@
 	  "meta": "spikes",
       "team": [
         {
-          "name": "conkeldurr",
+          "name": "galvantula",
+                    "dvs": {
+                        "atk": 14,
+						"def": 12,
+						"hp": 3,
+						"spa": 15,
+						"spd": 15,
+						"spe": 15
+                    },
           "level": 61,
           "item": "gold-berry",
           "moves": [
-            "return",
-            "submission",
-			"earthquake",
-			"rock-slide"
+            "thunder-wave",
+            "thunderbolt",
+			"hp-fire",
+			"fury-cutter"
           ]
         },
         {
@@ -45716,14 +45837,14 @@
           ]
         },
         {
-          "name": "klinklang",
-          "level": 60,
+          "name": "scrafty",
+          "level": 61,
           "item": "quick-claw",
           "moves": [
-            "toxic",
+            "cross-chop",
             "substitute",
-            "comet-punch",
-			"return"
+            "shadow-ball",
+			"ancientpower"
           ]
         },
         {
@@ -45843,9 +45964,9 @@
           "item": "leftovers",
           "moves": [
             "moonlight",
+			"toxic",
             "night-shade",
-            "bone-rush",
-			"shadow-ball"
+            "bone-rush"
 		  ]
 		}	    
       ]
@@ -45871,10 +45992,10 @@
 	  	  "level": 60,
 	  	  "item": "quick-claw",
 	  	  "moves": [
-	    	"zap-cannon",
-	    	"flamethrower",
-	        "surf",
-	    	"giga-drain"
+	    	"giga-drain",
+	    	"glare",
+	        "zap-cannon",
+	    	"flamethrower"
           ]
         },
         {
@@ -45944,10 +46065,10 @@
 	  	  "level": 60,
 	  	  "item": "quick-claw",
 	  	  "moves": [
-	    	"zap-cannon",
-	    	"flamethrower",
-	        "surf",
-	    	"giga-drain"
+	    	"giga-drain",
+	    	"glare",
+	        "zap-cannon",
+	    	"flamethrower"
           ]
         },
         {
@@ -46017,10 +46138,10 @@
 	  	  "level": 60,
 	  	  "item": "quick-claw",
 	  	  "moves": [
-	    	"zap-cannon",
-	    	"flamethrower",
-	        "surf",
-	    	"giga-drain"
+	    	"giga-drain",
+	    	"glare",
+	        "zap-cannon",
+	    	"flamethrower"
           ]
         },
         {
@@ -46096,9 +46217,9 @@
 						"spe": 15
                     },
 	  	  "level": 60,
-	  	  "item": "quick-claw",
+	  	  "item": "focus-band",
 	  	  "moves": [
-	    	"fire-blast",
+	    	"flamethrower",
 	    	"shadow-ball",
 	        "thunderbolt",
 	    	"hp-grass"
@@ -46106,7 +46227,7 @@
         },
         {
           "name": "gigalith",
-          "level": 60,
+          "level": 59,
           "item": "gold-berry",
           "moves": [
             "explosion",
@@ -46118,7 +46239,7 @@
         {
           "name": "seismitoad",
           "level": 60,
-          "item": "brightpowder",
+          "item": "nevermeltice",
           "moves": [
             "surf",
             "earthquake",
@@ -46136,7 +46257,7 @@
       "team": [
         {
           "name": "musharna",
-          "level": 60,
+          "level": 59,
           "item": "gold-berry",
           "moves": [
             "lovely-kiss",
@@ -46362,14 +46483,14 @@
           ]
         },
         {
-          "name": "serperior",
+          "name": "scolipede",
           "level": 61,
-          "item": "mysteryberry",
+          "item": "gold-berry",
           "moves": [
             "reflect",
-            "leech-seed",
-            "petal-dance",
-			"iron-tail"
+            "sludge-bomb",
+            "fury-cutter",
+			"horn-attack"
           ]
         },
         {
@@ -46433,7 +46554,7 @@
         },
         {
           "name": "krookodile",
-	  	  "level": 61,
+	  	  "level": 60,
 	  	  "item": "quick-claw",
 	  	  "moves": [
 			"crunch",
@@ -46495,7 +46616,7 @@
       "team": [
         {
           "name": "cofagrigus",
-          "level": 61,
+          "level": 62,
           "item": "leftovers",
           "moves": [
             "protect",
@@ -46687,18 +46808,18 @@
         },
         {
           "name": "archeops",
-	  	  "level": 63,
+	  	  "level": 62,
 	  	  "item": "gold-berry",
 	  	  "moves": [
 	    	"wing-attack",
 	    	"rock-slide",
-	        "earthquake",
+	        "quick-attack",
 	    	"dragonbreath"
           ]
         },
         {
           "name": "darmanitan",
-          "level": 63,
+          "level": 62,
           "item": "pink-bow",
           "moves": [
             "double-edge",
@@ -46709,11 +46830,11 @@
 		},
 		{
 		  "name": "hydreigon",
-		  "level": 63,
+		  "level": 62,
 		  "item": "charcoal",
 		  "moves": [
 			"dragonbreath",
-			"flamethrower",
+			"wing-attack",
 			"crunch",
 			"steel-wing"
 		  ]
@@ -46914,7 +47035,7 @@
         {
           "name": "seismitoad",
           "level": 68,
-          "item": "brightpowder",
+          "item": "mystic-water",
           "moves": [
             "surf",
             "ice-beam",
@@ -46992,9 +47113,9 @@
           "item": "quick-claw",
           "moves": [
             "megahorn",
+            "sleep-talk",
             "steel-wing",
-            "horn-attack",
-            "wing-attack"
+            "waterfall"
 		  ]
 		},
 		{
@@ -47680,7 +47801,7 @@
           "moves": [
             "sacred-fire",
 			"shadow-ball",
-			"shadow-ball",
+			"rock-slide",
 			"return"
 		  ]
 		},
@@ -47793,10 +47914,10 @@
           "level": 70,
           "item": "gold-berry",
           "moves": [
+			"moonlight",
             "crunch",
             "drill-peck",
-			"bone-rush",
-			"egg-bomb"
+			"bone-rush"
           ]
         },
         {
@@ -47859,7 +47980,7 @@
 			"crunch",
 			"earthquake",
 			"rock-slide",
-			"submission"
+			"dragonbreath"
 		  ]
 		}	    
       ]
@@ -47946,7 +48067,7 @@
 		  "moves": [
 			"wing-attack",
 			"rock-slide",
-			"earthquake",
+			"dragonbreath",
 			"hp-fighting"
 		  ]
 		}	    
@@ -48019,7 +48140,7 @@
 			"earthquake",
 			"shadow-ball",
 			"submission",
-			"rock-slide"
+			"ice-punch"
 		  ]
 		}	    
       ]

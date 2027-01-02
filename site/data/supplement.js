@@ -83,7 +83,7 @@
 			"berry": ["HELD_BERRY", 10],
 			"berry-juice": ["HELD_BERRY", 20],
 			"gold-berry": ["HELD_BERRY", 30],
-			"moomoo-milk": ["HELD_BERRY", 40],
+			"moomoo-milk": ["HELD_BERRY", 50],
 			"psncureberry": ["HELD_HEAL_POISON", 0],
 			"przcureberry": ["HELD_HEAL_PARALYZE", 0],
 			"mint-berry": ["HELD_HEAL_SLEEP", 0],

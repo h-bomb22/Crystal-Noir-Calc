@@ -154,24 +154,12 @@
 		return x == null ? "" : (Math.round(x * 10) / 10) + "%";
 	}
 
-	// When a trade is offered: its times of day, or any time (no list).
-	var TIME_NAMES = { morning: "Morning", day: "Day", night: "Night" };
-	function tradeTime(times) {
-		if (!times || !times.length || times.length >= 3) {
-			return "Any time";
-		}
-		return times.map(function (t) { return TIME_NAMES[t] || t; }).join(" / ");
-	}
-
-	// The Pokemon a trade asks for, each with its sprite, when the offer
-	// stands and the item the Pokemon you get holds.
+	// The Pokemon a trade asks for, each with its sprite, and where to find it.
 	function wants(m) {
-		var offers = m.offers && m.offers.length ? m.offers : m.wants.map(function (k) { return { wants: k }; });
-		return "<div class=\"trade-wants\">" + offers.map(function (o) {
+		return "<div class=\"trade-wants\">" + m.offers.map(function (o) {
 			return "<span class=\"trade-offer\">" +
 				link("#/dex/pokemon/" + o.wants, HC.dom.sprite(o.wants, "sprite small") + esc(HC.fmt.species(o.wants)), "trade-want") +
-				" <span class=\"faint\">" + esc(tradeTime(o.time)) + "</span>" +
-				(o.item ? " <span class=\"faint\">holds</span> " + HC.dom.itemChip(o.item) : "") + "</span>";
+				(o.note ? " <span class=\"faint\">" + esc(o.note) + "</span>" : "") + "</span>";
 		}).join("<span class=\"faint\">or</span>") + "</div>";
 	}
 

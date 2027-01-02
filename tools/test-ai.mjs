@@ -179,5 +179,9 @@ same("live: one level off", who(n2.map((m, i) => i ? m : { ...m, level: m.level 
 same("live: one Pokemon off", who(n2.map((m, i) => i ? m : { ...m, species: "patrat" })), "n-2");
 same("live: unknown team", who(n2.map((m) => ({ ...m, species: "patrat" }))), null);
 
+// What a trade asks for comes out of its "Traded for ..." text.
+const trades = HC.db.areas.flatMap((a) => a.pools.filter((p) => p.type === "trade").flatMap((p) => p.pool));
+same("every trade says what you give", trades.filter((r) => !r.wants).map((r) => r.pokemon), []);
+same("Violet trade", trades.filter((r) => r.pokemon === "roggenrola").map((r) => [r.wants, r.note]), [["sewaddle", "in the southern house"]]);
 console.log(passed + " passed, " + failed + " failed");
 process.exit(failed ? 1 : 0);

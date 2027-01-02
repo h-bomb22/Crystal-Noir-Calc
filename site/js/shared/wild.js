@@ -32,9 +32,9 @@
 	// One table's rows: repeats of a species merged (chances added, every level
 	// listed), then the dupes clause applied. With a type the game does not
 	// reroll, a dupe is only marked (caught) and the odds stay the game's.
-	// A trade offer: what it asks for, when, and the item its Pokemon holds.
+	// A trade offer: what it asks for, and where.
 	function offer(r) {
-		return { wants: r.wants, time: r.time || null, item: r.item || null };
+		return { wants: r.wants, note: r.note || "" };
 	}
 
 	function poolRows(rows, fixed, type) {
@@ -47,14 +47,11 @@
 				if (hit.levels.indexOf(r.level) < 0) {
 					hit.levels.push(r.level);
 				}
-				// One Pokemon can be offered for two (Kyle's Onix: Kabutops by
-				// day, Omastar at night), each its own trade.
-				if (r.wants && hit.wants.indexOf(r.wants) < 0) {
-					hit.wants.push(r.wants);
+				if (r.wants) {
 					hit.offers.push(offer(r));
 				}
 			} else {
-				merged.push({ key: k, chance: r.chance || 0, levels: [r.level], wants: r.wants ? [r.wants] : [],
+				merged.push({ key: k, chance: r.chance || 0, levels: [r.level],
 					offers: r.wants ? [offer(r)] : [] });
 			}
 		});

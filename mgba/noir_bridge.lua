@@ -1,4 +1,4 @@
--- Crystal Noir Live Link for mGBA - bridge v17
+-- Crystal Noir Live Link for mGBA - bridge v18
 --
 -- Load it in mGBA 0.10 or newer: Tools > Scripting > File > Load script.
 --
@@ -15,7 +15,7 @@
 -- file turns them off. It reads noir_bridge.cfg (port, commands) and never
 -- writes a file or runs a program.
 
-local BRIDGE_VERSION = 17
+local BRIDGE_VERSION = 18
 
 local DEFAULT_PORT = 31124
 
@@ -94,12 +94,13 @@ local PARTY_STRIDE = 0x30
 local MON_TABLE_ENTRIES = 251
 
 -- The PC boxes: 16 boxes of 20 slots. Each box is 0x21 bytes in save bank 1
--- from $af20 (save file offset $2f20): 20 entry numbers, then 3 bytes of
+-- from $ad10: 20 entry numbers, then 3 bytes of
 -- flags saying which of the two Pokemon databases each entry is in. The
 -- databases are save banks 2 and 3 (file offsets $4000 and $6000), 0x2f
--- bytes a Pokemon. This is the layout emi's calc reads from a .sav file.
+-- bytes a Pokemon. These are the boxes as they stand in play; the copy at
+-- $af20, which emi's calc reads from a .sav file, only changes when you save.
 local BOX_META_BANK = 1
-local BOX_META_BASE = 0xaf20
+local BOX_META_BASE = 0xad10
 local BOX_STRIDE = 0x21
 local BOX_BANKS_OFF = 0x14
 local MONS_PER_BOX = 20
@@ -592,19 +593,41 @@ local function sramDomain()
 	return dom
 end
 
--- Reading save memory over the bus is only safe while the game idles in a
--- known routine. Those ROM addresses are not known for Crystal Noir, so the
--- boxes are read through mGBA's own view of the save memory instead, which
--- needs no such care. idle_from / idle_to in noir_bridge.cfg (decimal ROM
--- addresses of DelayFrame's wait loop) turn the bus path back on.
+-- mGBA shows save memory only while the game has it switched on, which is
+-- rare. The rest of the time the script switches it on itself, which is only
+-- safe while the game idles in DelayFrame's wait loop. The loop is found by its
+-- code, so a build that moves it still works: halt / nop /
+-- ld a, [wVBlankOccurred] / and a / jr nz, halt / ret.
+local IDLE_LOOP = { 0x76, 0x00, 0xfa, false, false, 0xa7, 0x20, 0xf8, 0xc9 }
+local idleAt, idleRom = nil, nil
+
+local function findIdleLoop()
+	for addr = 0x150, 0x3ff0 do
+		local hit = true
+		for i, want in ipairs(IDLE_LOOP) do
+			if want and emu:read8(addr + i - 1) ~= want then
+				hit = false
+				break
+			end
+		end
+		if hit then
+			return addr
+		end
+	end
+	return nil
+end
+
 local function cpuIdle()
 	local okCall, pc = pcall(function() return emu:readRegister("pc") & 0xffff end)
 	if not okCall or type(pc) ~= "number" then
 		return false
 	end
 	GATE.lastPc = pc
-	local from, to = tonumber(GATE.cfg.idle_from), tonumber(GATE.cfg.idle_to)
-	return from ~= nil and to ~= nil and pc >= from and pc < to
+	local rom = (emu:read8(0x14e) << 8) | emu:read8(0x14f)
+	if rom ~= idleRom then
+		idleAt, idleRom = findIdleLoop(), rom
+	end
+	return idleAt ~= nil and pc >= idleAt and pc < idleAt + #IDLE_LOOP
 end
 
 local sramMode = nil

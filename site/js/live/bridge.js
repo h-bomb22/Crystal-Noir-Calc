@@ -27,7 +27,7 @@
 	"use strict";
 
 	var DEFAULT_PORT = 31124;
-	var WANT_VERSION = 17;       // the noir_bridge.lua this site ships with (v17: changed snapshots in the ping)
+	var WANT_VERSION = 18;       // the noir_bridge.lua this site ships with (v18: reads the PC boxes as you play)
 	var MIN_BOX_VERSION = 2;     // older scripts read PC boxes wrong
 	var DOWN_AFTER_MS = 6000;    // silence before the link counts as down
 	var STATE_EVERY_MS = 10000;  // re-read /state this often even with no change
@@ -943,7 +943,7 @@
 			live.patch = j.patch || live.patch;
 			if (live.version < WANT_VERSION && !live.toldOld) {
 				live.toldOld = true;
-				say("Your script is older than this site. It still works, but the new noir_bridge.lua (see Settings) syncs battle changes in fewer requests.", true);
+				say("Your script is older than this site. It cannot read your PC boxes reliably. Load the new noir_bridge.lua (see Settings).", true);
 			}
 			if (params.state_since != null && HC.store.setting("liveAutoSync") !== false) {
 				if (j.state && j.state.ok && Array.isArray(j.state.party)) {

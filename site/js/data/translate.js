@@ -508,7 +508,7 @@
 			}
 			return at || [];
 		}
-		function rows(list, where) {
+		function rows(list, where, type) {
 			var out = [];
 			arr(list).forEach(function (r) {
 				var sp = r && speciesKey(r.pokemon, where);
@@ -519,19 +519,26 @@
 				if (r.extra) {
 					row.note = String(r.extra);
 				}
+				// "Traded for sewaddle in the southern house": what you give, then where.
+				var trade = type === "trade" && /^Traded for (\S+)\s*(.*)$/i.exec(row.note || "");
+				var wants = trade && speciesKey(trade[1], where);
+				if (wants) {
+					row.wants = wants;
+					row.note = trade[2];
+				}
 				out.push(row);
 			});
 			return out;
 		}
-		function pool(p, where) {
+		function pool(p, where, type) {
 			if (typeof p === "string") {
 				p = resolve(p, where);
 			}
 			if (Array.isArray(p)) {
-				return rows(p, where);
+				return rows(p, where, type);
 			}
 			var out = {};
-			Object.keys(p || {}).forEach(function (k) { out[k] = rows(p[k], where); });
+			Object.keys(p || {}).forEach(function (k) { out[k] = rows(p[k], where, type); });
 			return out;
 		}
 		var areas = [];
@@ -549,7 +556,7 @@
 			areas.push({
 				key: key,
 				pools: arr(e.pools).filter(function (p) { return p && p.type; }).map(function (p) {
-					return { type: slug(p.type), pool: pool(p.pool, "The " + p.type + " table of " + key) };
+					return { type: slug(p.type), pool: pool(p.pool, "The " + p.type + " table of " + key, slug(p.type)) };
 				})
 			});
 		});
